@@ -21,7 +21,7 @@
 
 > **SoftwareD eveloper** building production-ready web applications and digital products.
 > Based in **Rwanda** — focused on clean code, practical system design, and fast iteration.
-> Specializes in full-stack development, collaborative Developing, and launch-ready project delivery.
+> Specializes in full-stack development, collaborative development, and launch-ready project delivery.
 
 | 🧩 Focus | 🛠️ Tools | 🎯 Goal |
 |----------|----------|---------------|
@@ -44,11 +44,11 @@
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack | Link |
-|---------|-------------|-------|------|
-| **Personal Portfolio** | Showcases professional profile and projects | HTML, CSS, JavaScript | [Live site](https://mbonigabapacific.github.io/site) |
-| **mrcar** | mordern car online shiping and puurchasement webb app | React, Node.js, postgre(DB) |(https://github.com/mbonigabapacific/mrcar) |
-|**rwdev**| new personal control platform for self agendering and saving tracker | React trubo,postgre(DB)|(https://github.com/mbonigabapacific/rwdev)|
+| Project | Description | Stack | Link |
+|---|---|---|---|
+| 🚗 **MrCar** | Modern online car marketplace for buying and selling vehicles. | React • Node.js • PostgreSQL | [Repository](https://github.com/mbonigabapacific/mrcar) |
+| 📊 **RWDev** | Personal productivity platform for task management, budgeting, and savings tracking. | React • PostgreSQL | [Repository](https://github.com/mbonigabapacific/rwdev) |
+| 🌐 **Personal Portfolio** | Showcases professional profile and projects | HTML • SCSS • JavaScript • Webpack • Jekyll • GitHub Pages | [Live site](https://mbonigabapacific.github.io/site) |
 
 ---
 
@@ -65,14 +65,69 @@
 
 ---
 
+## 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,mysql,php,tailwind,bootstrap,git,github,vscode,figma,linux" />
+
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=mbonigabapacific&theme=algolia&no-frame=true&margin-w=10"/>
+
+</p>
+
+## 🐍 Contribution Graph
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/mbonigabapacific/mbonigabapacific/output/github-contribution-grid-snake.svg"/>
+
+</p>
+
+## 📚 Currently Learning
+
+- Advanced React
+- Next.js 15
+- PostgreSQL
+- Docker
+- CI/CD
+- Cloud Deployment
+
+## 🤝 Open Source
+
+I enjoy contributing to open-source projects, building developer tools, and collaborating with teams to create practical software solutions.
+
+## 💬 Favorite Quote
+
+> "First, solve the problem. Then, write the code."
+> — John Johnson
+
+## ⭐ If you like my work
+
+Give a ⭐ to repositories you find useful. It motivates me to keep building.
+
+## 📈 More Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbonigabapacific&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_USERNAME"/>
+
+</p>
+
 ## 🌍 Connect with Me
 
 <p align="center">
   <a href="https://mbonigabapacific.github.io/site"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="https://github.com/mbonigabapacific"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.instagram.com/_.pac._rw"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://twitter.com/@mbonigabapac"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://wa.me/+250796302724"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://twitter.com/mbonigabapac"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://wa.me/250796302724"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
   <a href="mailto:mbonigabapacific003@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -87,8 +142,8 @@
 - Email: **mbonigabapacific003@gmail.com**
 - Website: **https://mbonigabapacific.github.io/site**
 - Instagram: **https://www.instagram.com/_.pac._rw**
-- Twitter: **https://twitter.com/@mbonigabapac**
-- WhatsApp: **https://wa.me/+250796302724**
+- Twitter: **https://twitter.com/mbonigabapac**
+- WhatsApp: **https://wa.me/250796302724**
 
 ---
 
