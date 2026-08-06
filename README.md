@@ -281,7 +281,7 @@ An open research platform that empowers students and researchers to publish, dis
 |---------|-------------|-------|------|
 | **Personal Portfolio** | Showcases professional profile and projects | HTML, CSS, JavaScript | [Live site](https://mbonigabapacific.github.io/site) |
 | **mrcar** | mordern car online shiping and puurchasement webb app | React, Node.js, postgre(DB) |(https://github.com/mbonigabapacific/mrcar) |
-|**rwSwarm**| new personal control platform for self agendering and saving tracker | React trubo,postgre(DB)|(https://rwSwarm.vercel.app)|
+|**rwSwarm**| new personal control platform for self agendering and saving tracker | React trubo,postgre(DB)|[Live site](https://rwSwarm.vercel.app)|
 
 ---
 
