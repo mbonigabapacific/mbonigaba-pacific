@@ -3,7 +3,7 @@
 <!-- ========================================================= -->
 
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:0F172A,100:00CFFF&text=Mbonigaba%20Pacific&fontColor=ffffff&fontSize=48&fontAlignY=35&animation=fadeIn&desc=Software%20dEVELOPER%20•%20Technical%20Lead%20•%20UI/UX%20Designer&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:0F172A,100:00CFFF&text=Mbonigaba%20Pacific&fontColor=ffffff&fontSize=48&fontAlignY=35&animation=fadeIn&desc=Software%20Developer%20•%20Technical%20Lead%20•%20UI/UX%20Designer&descAlignY=58"/>
 </p>
 
 <p align="center">
@@ -22,17 +22,13 @@
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
 </p>
 
 ---
 
 # 👋 Hello!
 
-I'm **Mbonigaba Pacific**, a Software Engineer passionate about building digital products that solve meaningful real-world problems.
+I'm **Mbonigaba Pacific**, a Software Developer passionate about building digital products that solve meaningful real-world problems.
 
 I enjoy transforming ideas into products that are **beautiful**, **scalable**, **accessible**, and **impactful**.
 
@@ -58,7 +54,7 @@ const Pacific = {
 
     location: "Rwanda 🇷🇼",
 
-    role: "Software Engineer",
+    role: "Software Developer",
 
     currentFocus: [
         "Full Stack Development",
@@ -78,17 +74,12 @@ const Pacific = {
     ],
 
     motto:
-    "Design with empathy. Build with excellence."
+    "Analyse then Build."
 }
 ```
 
 ---
 
-# 💼 Leadership
-
-## 🛡 Technical Lead — RareBridge
-
-Leading the technical direction of a platform helping families understand and navigate rare diseases through accessible healthcare information and thoughtful user experience.
 
 ### Responsibilities
 
@@ -112,35 +103,7 @@ Focus areas:
 - Research Experience
 - AI Features
 
----
-
-## 🎨 UI/UX & Tech Lead — OpportunityMap
-
-Designing user experiences and leading frontend implementation for a platform connecting people with opportunities worldwide.
-
-Responsibilities include:
-
-- Design Systems
-- React Development
-- Figma Components
-- Product Strategy
-
----
-
-## 💊 Backend Developer — Rwanda National E-Pharmacy Platform
-
-Developing scalable backend services powering digital pharmacy infrastructure.
-
-Working with:
-
-- NestJS
-- Prisma
-- PostgreSQL
-- REST APIs
-- Authentication
-- Swagger Documentation
-
----
+--- 
 
 # 🌍 Current Mission
 
@@ -164,7 +127,7 @@ I'm currently focused on building software that creates measurable impact across
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=js,ts,java,python,php,c,cpp"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,php"/>
 
 </p>
 
